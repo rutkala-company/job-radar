@@ -43,6 +43,7 @@ audytio
 auroria
 auticon
 autopay
+avanssur
 axence
 axosgroup
 b2bnetwork
@@ -236,6 +237,7 @@ humanfocus
 humangroup
 humanhunter
 humanhunterpro
+idealwork
 ideamotive
 iigspzoo
 immersion
@@ -342,6 +344,7 @@ navifleet
 navigal
 neontri
 new
+nexio
 nextbikepolskasa
 nextepisode
 nexttechnology
