@@ -1,4 +1,4 @@
-# Job radar, 2026-12-26
+# Job radar, 2026-12-27
 
 **Roles: 0 new, 100 still open. Parallel work: 0 new, 55 still open.**
 
@@ -33,7 +33,6 @@ Nothing new today.
 | 72 | [Solution Architect - Healthcare (Mid/Senior)](https://apply.workable.com/j/56A2695B4D) | exerizon | Poland, remote: Warsaw, Masovian Voivodeship, Poland | 2026-10-20 |  |
 | 72 | [Product Manager, Mobile Games Portfolio](https://apply.workable.com/j/6F1DF53051) | userwise-services | Poland, remote: Poland | 2026-11-10 |  |
 | 72 | [Product Lead (Generative Media AI)](https://job-boards.eu.greenhouse.io/prolific/jobs/5037021101) | prolific | Remote, Europe or worldwide: Based within commutable distance of at least one of our glob | 2026-11-19 |  |
-| 72 | [Data/Reporting Team Lead](https://job-boards.greenhouse.io/focalsystems/jobs/6144031004) | focalsystems | Poland, remote: Poland / Focal - Remote | 2026-08-14 |  |
 | 71 | [Product Manager, Data Platform](https://job-boards.greenhouse.io/enveritas/jobs/5512281008) | enveritas | Remote, Europe or worldwide: Global - Remote Work | 2026-12-17 |  |
 | 71 | [Principal Product Manager - Professional Trading Tools & Experience](https://job-boards.greenhouse.io/okx/jobs/8004117003) | okx | Remote, Europe or worldwide: Remote Roles - EMEA | 2026-12-18 |  |
 | 71 | [Product Manager](https://jobs.ashbyhq.com/growetalents/9693392d-2036-4002-9b13-22e9dab807f6) | growetalents | Remote, Europe or worldwide: Anywhere | 2026-12-10 |  |
@@ -103,7 +102,7 @@ Nothing new today.
 | 60 | [AI Enablement and Learning Specialist](https://jobs.lever.co/superside/1c1c63a1-164b-42ef-9fc1-2ae12257d730) | superside | Remote, Europe or worldwide: EMEA (remote) | 2026-10-13 |  |
 | 60 | [Principal Product Manager – Database Change Governance, Security & Ecosystem Integrations (Remote, US-Based)](https://www.liquibase.com/company/careers?gh_jid=8011001) | liquibase | Remote, region not stated: Remote | 2026-10-19 |  |
 | 59 | [AI Enablement Expert](https://11bitstudios.recruitee.com/o/ai-enablement-expert) | 11bitstudios | Poland, remote mentioned in the text: Warszawa, Mazowieckie, Poland | 2026-11-09 |  |
-| 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-25 | office days |
+| 59 | [Software and Solution Architect](https://job-boards.eu.greenhouse.io/eqtpartners/jobs/4880244101) | eqtpartners | Poland, office or hybrid: Warszawa, Masovian Voivodeship, Poland / Warsaw | 2026-12-27 | office days |
 | 59 | [Senior Solutions Engineer - Presales](https://job-boards.eu.greenhouse.io/lighthouse/jobs/5020412101) | lighthouse | Text says remote from Poland or Europe: Barcelona, Spain / Barcelona Office | 2026-12-17 |  |
 | 59 | [Analytics Implementation Consultant](https://job-boards.eu.greenhouse.io/sportygroup/jobs/4933981101) | sportygroup | Remote, Europe or worldwide: Europe - Remote | 2026-09-22 |  |
 | 59 | [Consultant, Business Intelligence](https://job-boards.greenhouse.io/apiphani/jobs/5236591007) | apiphani | Remote, region not stated: Remote | 2026-11-09 |  |
@@ -114,6 +113,7 @@ Nothing new today.
 | 58 | [Human Resource Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4605326101) | agency | Remote, Europe or worldwide: United States of America / Worldwide - Remote | 2026-11-09 |  |
 | 58 | [Senior Business Analyst](https://job-boards.eu.greenhouse.io/rtbhouse/jobs/5026556101) | rtbhouse | Poland, remote mentioned in the text: Poland | 2026-11-30 |  |
 | 58 | [Senior Technical Product Manager (Healthcare)](https://job-boards.greenhouse.io/xebiacee/jobs/6268448004) | xebiacee | Poland, office or hybrid: Bulgaria; Poland; Romania / XCEE | 2026-12-11 | office days |
+| 57 | [Business Analyst / Functional Consultant (Microsoft Dynamics 365 & Power Platform)](https://itsquad.traffit.com/public/an/f7208a39d11451cc18a651cc95b4eecb4a6d3636?source=career_page) | itsquad | Location unclear, remote mentioned:  | 2026-12-02 |  |
 
 ## Parallel work: still open
 
@@ -180,26 +180,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1499 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3887 | 62597 | 26 | 1 | 0 |  |
-| bamboohr | 12656 | 9792 | 50644 | 30 | 0 | 6 |  |
-| breezy | 3865 | 2747 | 26063 | 2 | 0 | 0 |  |
+| arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3892 | 62852 | 25 | 918 | 0 |  |
+| bamboohr | 12656 | 8354 | 42407 | 27 | 14 | 2739 | time budget reached; the rest is checked on the next runs |
+| breezy | 3865 | 2745 | 26038 | 2 | 1040 | 4 |  |
 | freelancer | 0 | 1 | 53 | 4 | 0 | 0 |  |
-| greenhouse | 11931 | 7629 | 210781 | 93 | 0 | 0 | slowed down 37 times |
+| greenhouse | 11931 | 3746 | 97085 | 44 | 3866 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1857 | 61419 | 11 | 0 | 0 |  |
-| lever_eu | 126 | 83 | 3098 | 2 | 0 | 0 |  |
-| personio | 7471 | 4065 | 32147 | 1 | 0 | 0 | slowed down 30 times |
-| pinpoint | 968 | 876 | 17486 | 0 | 1 | 0 |  |
-| recruitee | 4225 | 1056 | 21088 | 5 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1857 | 61345 | 11 | 544 | 0 |  |
+| lever_eu | 126 | 83 | 3098 | 2 | 31 | 0 |  |
+| personio | 7471 | 1973 | 15759 | 1 | 2006 | 0 | slowed down 33 times |
+| pinpoint | 968 | 876 | 17477 | 0 | 1 | 0 |  |
+| recruitee | 4225 | 826 | 13345 | 1 | 87 | 1 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 11 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60126 | 9 | 0 | 0 |  |
-| teamtailor | 3822 | 1298 | 14965 | 0 | 0 | 0 |  |
-| traffit | 561 | 447 | 6267 | 22 | 0 | 0 |  |
+| smartrecruiters | 2954 | 2952 | 60106 | 9 | 0 | 1 |  |
+| teamtailor | 3852 | 793 | 9377 | 0 | 2880 | 7 |  |
+| traffit | 564 | 450 | 6386 | 22 | 5 | 74 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 516 | 5640 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 307 | 10059 | 2 | 16 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 2 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
