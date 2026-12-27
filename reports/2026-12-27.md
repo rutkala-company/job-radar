@@ -1,14 +1,19 @@
 # Job radar, 2026-12-27
 
-**Roles: 0 new, 100 still open. Parallel work: 0 new, 55 still open.**
+**Roles: 1 new, 100 still open. Parallel work: 2 new, 54 still open.**
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 55 | [Clean Sales Data Power BI Dashboard](https://www.freelancer.com/projects/business-intelligence/Clean-Sales-Data-Power-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 87 | [Clean Sales Data Power BI Dashboard](https://www.freelancer.com/projects/business-intelligence/Clean-Sales-Data-Power-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
+| 87 | [Financial Data Cleaning and Reporting](https://www.freelancer.com/projects/sql/Financial-Data-Cleaning-Reporting) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 
 ## Roles: still open
 
@@ -127,7 +132,6 @@ Nothing new today.
 | 87 | [Data Engineer, AI & Analytics (Remote - Contractor)](https://jobs.ashbyhq.com/masabi/9bab4382-fdaa-476e-b7f4-5ee746005e5b) | masabi | Poland, remote: Poland | 2026-11-26 | freelance / contract: "contractor"; freelance / contract (in text): "contract role"; short-term (up to 12 months): "12-month fixed-term contract" |
 | 87 | [Data Analyst Resume Preparation](https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Sales Analytics Dashboard and Insights](https://www.freelancer.com/projects/data-analysis/Sales-Analytics-Dashboard-Insights) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
-| 87 | [Clean Sales Data Power BI Dashboard](https://www.freelancer.com/projects/power-bi/Clean-Sales-Data-Power-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Power BI Retail Sales Dashboard -- 2](https://www.freelancer.com/projects/sql/Power-Retail-Sales-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 86 | [Data Platform Product Owner / Business Analyst](https://jobs.lever.co/margo-group/227cc1e8-7106-441b-af26-436cbdf9caa8) | margo-group | Poland, remote: Warsaw (remote) | 2026-09-28 | freelance / contract: "contract" |
 | 81 | [Marketing Analytics AI Research Contributor](https://jobs.ashbyhq.com/aptura/2accfded-9a2d-4850-b267-917c81f9d523) | aptura | Remote, Europe or worldwide: Global | 2026-10-19 | freelance / contract: "contract"; freelance / contract (in text): "independent contractor" |
@@ -181,25 +185,25 @@ Nothing new today.
 |---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
 | arbeitnow | 0 | 1 | 1500 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3892 | 62852 | 25 | 918 | 0 |  |
-| bamboohr | 12656 | 8354 | 42407 | 27 | 14 | 2739 | time budget reached; the rest is checked on the next runs |
-| breezy | 3865 | 2745 | 26038 | 2 | 1040 | 4 |  |
-| freelancer | 0 | 1 | 53 | 4 | 0 | 0 |  |
-| greenhouse | 11931 | 3746 | 97085 | 44 | 3866 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| ashby | 4983 | 3892 | 62861 | 25 | 1 | 0 |  |
+| bamboohr | 12656 | 9792 | 50663 | 30 | 0 | 10 |  |
+| breezy | 3865 | 2745 | 25929 | 2 | 2 | 0 |  |
+| freelancer | 0 | 1 | 52 | 7 | 0 | 0 |  |
+| greenhouse | 11931 | 7642 | 211503 | 93 | 22 | 0 | slowed down 30 times |
 | hackernews | 0 | 1 | 703 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1857 | 61345 | 11 | 544 | 0 |  |
-| lever_eu | 126 | 83 | 3098 | 2 | 31 | 0 |  |
-| personio | 7471 | 1973 | 15759 | 1 | 2006 | 0 | slowed down 33 times |
-| pinpoint | 968 | 876 | 17477 | 0 | 1 | 0 |  |
-| recruitee | 4225 | 826 | 13345 | 1 | 87 | 1 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1857 | 61287 | 11 | 0 | 0 |  |
+| lever_eu | 126 | 83 | 3098 | 2 | 0 | 0 |  |
+| personio | 7471 | 4475 | 35725 | 2 | 10 | 0 | slowed down 37 times |
+| pinpoint | 968 | 876 | 17481 | 0 | 0 | 0 |  |
+| recruitee | 4225 | 783 | 12145 | 5 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 11 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60106 | 9 | 0 | 1 |  |
-| teamtailor | 3852 | 793 | 9377 | 0 | 2880 | 7 |  |
-| traffit | 564 | 450 | 6386 | 22 | 5 | 74 |  |
+| smartrecruiters | 2954 | 2952 | 60099 | 9 | 0 | 0 |  |
+| teamtailor | 3852 | 1316 | 15247 | 0 | 779 | 0 |  |
+| traffit | 564 | 450 | 6386 | 22 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 307 | 10059 | 2 | 16 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 2 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 693 | 9947 | 1 | 1 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
