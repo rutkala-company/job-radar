@@ -6,7 +6,7 @@ from test_offline import J, BI
 
 def test_lab_profile():
     from radar.match import Group
-    g = Group()
+    g = Group(switched_off=True)
     L = next((p for p in g.extra if p.name == "lab"), None)
     if L is None:          # the lab profile is kept out of the public repo for now
         raise SystemExit("no lab profile")
