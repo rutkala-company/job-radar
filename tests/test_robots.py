@@ -73,7 +73,37 @@ def test_run_site():
         os.chdir(here)
 
 
+def test_a_block_is_not_gone():
+    """Many companies in use fail in a row: the site blocks us, they did not all leave."""
+    pages = {f"/c{n:02}": (200 if n < 5 else 403, {}, "[]") for n in range(60)}
+    at, asked = serve(pages)
+    here = os.getcwd()
+    os.chdir(tempfile.mkdtemp())
+    try:
+        os.makedirs("data/companies")
+        with open("data/companies/t.txt", "w") as f:
+            f.write("".join(f"c{n:02}\n" for n in range(60)) + "left\n")
+        before = {**{f"c{n:02}": [run.DAY - 1, 0] for n in range(60)}, "left": [run.DAY - 1, 0]}
+        run.save_json("data/state/t.json", before)
+        sources.SITES["t"] = (lambda slug: f"{at}/{slug}", lambda slug, raw: json.loads(raw), {})
+        stats = {}
+        run.run_site("t", None, 30, 1, 0, stats, [])
+        state = run.load_json("data/state/t.json", {})
+        assert stats["t"]["checked"] == 5 and stats["t"]["gone"] == 0, stats
+        assert "in a row" in stats["t"]["stopped"], stats
+        assert sum(s != before[k] for k, s in state.items()) == 5 and len(asked) < 40, state   # the rest waits
+        # single companies that leave are still recorded
+        pages.update({f"/c{n:02}": (200, {}, "[]") for n in range(60) if n != 7})
+        run.run_site("t", None, 30, 1, 0, stats, [])
+        state = run.load_json("data/state/t.json", {})
+        assert stats["t"]["gone"] == 2 and state["c07"][1] == 1 and state["left"][1] == 1, stats
+    finally:
+        del sources.SITES["t"]
+        os.chdir(here)
+
+
 if __name__ == "__main__":
     test_get()
     test_run_site()
+    test_a_block_is_not_gone()
     print("robots checks passed")
