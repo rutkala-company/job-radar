@@ -7,10 +7,7 @@
   ],
   "steps": {
     "input": {
-      "seal": "a8c78442b66d728ef8959563dc890738be7044b168af1c1ff671a464190a4aea"
-    },
-    "initial": {
-      "seal": "da18878ebbb2d69a6944094996908765033e1fb0f7ed34a5656ffa14628bf7c7"
+      "seal": "607b1dcb9019af2b0c909a10453f79744c2e9418037a7e8bb58b293d987e0fff"
     }
   }
 }
