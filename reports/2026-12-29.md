@@ -1,20 +1,18 @@
 # Job radar, 2026-12-29
 
-**Roles: 2 new, 100 still open. Parallel work: 2 new, 57 still open.**
+**Roles: 1 new, 100 still open. Parallel work: 1 new, 59 still open.**
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 63 | [Senior Business Analyst - Freelance](https://himalayas.app/companies/lingaro/jobs/senior-business-analyst-freelance?utm_source=api) | Lingaro | Poland, remote: Poland |  |  |
-| 55 | [Business Analyst (AI & Transformation)](https://innergo.traffit.com/public/an/73f778ec23192c037ee3c0a4bb2087264e39326d?source=career_page) | innergo | Poland, office or hybrid: Warszawa, Polska | 2026-12-29 | office days |
+| 45 | [AI Technical Transformation Lead](https://icsai.bamboohr.com/careers/157) | icsai | Remote, region not stated: (remote) |  |  |
 
 ## Parallel work (alongside the current contract): new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
-| 98 | [Senior Business Analyst - Freelance](https://himalayas.app/companies/lingaro/jobs/senior-business-analyst-freelance?utm_source=api) | Lingaro | Poland, remote: Poland |  | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
-| 87 | [Data Engineer, AI & Analytics (Remote - Contractor)](https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2) | Masabi | Poland, remote: Poland | 2026-12-29 | freelance / contract: "contractor"; freelance / contract (in text): "contract role"; short-term (up to 12 months): "12-month fixed-term contract" |
+| 59 | [Senior Business Data Analyst](https://arkatechture.pinpointhq.com/en/postings/9aa43238-5be2-4da3-893d-8da9474fa620) | arkatechture | Remote, region not stated: Remote (remote) |  | audit / assessment: "auditing reports" |
 
 ## Roles: still open
 
@@ -86,6 +84,7 @@
 | 64 | [AI / ML Consultant](https://jobs.lever.co/crosslaketech/12c592e5-7682-452c-bd3a-3bc73e8353ac) | crosslaketech | Remote, Europe or worldwide: Remote (Europe) (remote) | 2026-09-24 |  |
 | 64 | [Senior Technical Product Manager – Tracking Data (m/f/d)](https://jobs.smartrecruiters.com/redcare-pharmacy/744000167618549) | redcare-pharmacy | Text says remote from Poland or Europe: Köln, NRW, de | 2026-12-17 |  |
 | 63 | [Head of AI Transformation](https://boombit.traffit.com/public/an/9e3628fd1e9a066426eeb39305123b39324e3065?source=career_page) | boombit | Text says remote from Poland or Europe:  | 2026-12-08 |  |
+| 63 | [Senior Business Analyst - Freelance](https://himalayas.app/companies/lingaro/jobs/senior-business-analyst-freelance?utm_source=api) | Lingaro | Poland, remote: Poland |  |  |
 | 63 | [Sr. Fabric Technical Data Architect - Remote](https://job-boards.greenhouse.io/hermansoncompany/jobs/5461854008) | hermansoncompany | Remote, region not stated: Remote | 2026-12-02 |  |
 | 63 | [Senior Business Analyst - Freelance](https://jobs.lever.co/lingarogroup/c319e4cc-30bc-4d82-9dce-c2175e739b41) | lingarogroup | Poland, remote: Poland (remote) | 2026-12-28 |  |
 | 63 | [Microsoft Fabric Consultant (Flexible Part-Time) (K/M)](https://neontri.traffit.com/public/an/8da92446efa6d3a18cbfe1b21e7ed72b70622b69?source=career_page) | neontri | Location unclear, remote mentioned:  | 2026-12-22 |  |
@@ -119,12 +118,12 @@
 | 59 | [Senior Consultant, Data Analytics](https://triafed.com/jobs/?gh_jid=5499067008) | triafederal | Remote, region not stated: Remote | 2026-12-02 |  |
 | 58 | [Human Resource Specialist - Freelance AI Trainer Project](https://job-boards.eu.greenhouse.io/agency/jobs/4605326101) | agency | Remote, Europe or worldwide: United States of America / Worldwide - Remote | 2026-11-09 |  |
 | 58 | [Senior Business Analyst](https://job-boards.eu.greenhouse.io/rtbhouse/jobs/5026556101) | rtbhouse | Poland, remote mentioned in the text: Poland | 2026-11-30 |  |
-| 58 | [Senior Technical Product Manager (Healthcare)](https://job-boards.greenhouse.io/xebiacee/jobs/6268448004) | xebiacee | Poland, office or hybrid: Bulgaria; Poland; Romania / XCEE | 2026-12-11 | office days |
 
 ## Parallel work: still open
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
+| 98 | [Senior Business Analyst - Freelance](https://himalayas.app/companies/lingaro/jobs/senior-business-analyst-freelance?utm_source=api) | Lingaro | Poland, remote: Poland |  | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 98 | [Senior Business Analyst - Freelance](https://jobs.lever.co/lingarogroup/c319e4cc-30bc-4d82-9dce-c2175e739b41) | lingarogroup | Poland, remote: Poland (remote) | 2026-12-28 | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 96 | [Senior Fullstack Engineer with PowerBI - Freelance](https://apply.workable.com/j/491809B2E3) | netguru | Poland, remote: Poznań, Greater Poland Voivodeship, Poland | 2026-12-16 | freelance / contract: "freelance"; freelance / contract (in text): "freelancer" |
 | 94 | [Azure Data Architect - freelance](https://jobicy.com/jobs/169128-azure-data-architect-freelance) | Lingaro | Poland, remote: Poland | 2026-12-15 | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
@@ -132,6 +131,7 @@
 | 93 | [Build Jarvis AI Analytics Assistant](https://www.freelancer.com/projects/data-analytics/Build-Jarvis-Analytics-Assistant) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 91 | [GCP Data Architect - freelance](https://jobicy.com/jobs/168607-gcp-data-architect-freelance) | Lingaro | Poland, remote: Poland | 2026-12-12 | freelance / contract: "freelance" |
 | 89 | [1231 / Data & BI Specialist (Long-term, Part-time)](https://apply.workable.com/j/B8DB543943) | intetics-2 | Poland, remote: Poland | 2026-11-20 | part-time: "part-time" |
+| 87 | [Data Engineer, AI & Analytics (Remote - Contractor)](https://jobicy.com/jobs/172999-data-engineer-ai-analytics-remote-contractor-2) | Masabi | Poland, remote: Poland | 2026-12-29 | freelance / contract: "contractor"; freelance / contract (in text): "contract role"; short-term (up to 12 months): "12-month fixed-term contract" |
 | 87 | [Clean Sales Data Power BI Dashboard](https://www.freelancer.com/projects/business-intelligence/Clean-Sales-Data-Power-Dashboard) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Data Analyst Resume Preparation](https://www.freelancer.com/projects/data-analysis/Data-Analyst-Resume-Preparation) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 | 87 | [Sales Analytics Dashboard and Insights](https://www.freelancer.com/projects/data-analysis/Sales-Analytics-Dashboard-Insights) | Freelancer.com client | Remote, Europe or worldwide: Worldwide (remote) |  | freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
@@ -185,29 +185,29 @@
 
 ## What was read
 
-| Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |
-|---|---|---|---|---|---|---|---|
-| adzuna | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1473 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3890 | 62859 | 25 | 3 | 0 |  |
-| bamboohr | 12656 | 9781 | 50551 | 30 | 0 | 11 |  |
-| breezy | 3865 | 2742 | 25909 | 2 | 3 | 0 |  |
-| freelancer | 0 | 1 | 48 | 7 | 0 | 0 |  |
-| greenhouse | 11931 | 7622 | 210861 | 89 | 12 | 0 | slowed down 38 times |
-| hackernews | 0 | 1 | 702 | 0 | 0 | 0 |  |
-| himalayas | 0 | 1 | 200 | 2 | 0 | 0 |  |
-| jobicy | 0 | 1 | 200 | 3 | 0 | 0 |  |
-| jooble | 0 | 1 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1853 | 61221 | 14 | 4 | 0 |  |
-| lever_eu | 126 | 83 | 3082 | 2 | 0 | 0 |  |
-| personio | 7471 | 4353 | 34551 | 2 | 2 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| pinpoint | 968 | 875 | 17442 | 0 | 1 | 0 |  |
-| recruitee | 4225 | 717 | 9712 | 1 | 3 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| remoteok | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| remotive | 0 | 1 | 10 | 0 | 0 | 0 |  |
-| smartrecruiters | 2954 | 2952 | 60025 | 10 | 0 | 0 |  |
-| teamtailor | 3852 | 1315 | 15251 | 0 | 1 | 0 |  |
-| traffit | 564 | 439 | 6228 | 22 | 11 | 0 |  |
-| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 |  |
-| workable | 7498 | 530 | 15016 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |
+|---|---|---|---|---|---|---|---|---|
+| adzuna | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
+| arbeitnow | 0 | 1 | 1468 | 0 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3890 | 62809 | 25 | 2 | 0 | 0 |  |
+| bamboohr | 12656 | 6669 | 34541 | 20 | 0 | 0 | 5 | time budget reached; the rest is checked on the next runs |
+| breezy | 3865 | 2742 | 25906 | 2 | 1 | 0 | 0 |  |
+| freelancer | 0 | 1 | 47 | 7 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7618 | 205231 | 83 | 11 | 0 | 0 | slowed down 39 times |
+| hackernews | 0 | 1 | 702 | 0 | 0 | 0 | 0 |  |
+| himalayas | 0 | 1 | 200 | 0 | 0 | 0 | 0 |  |
+| jobicy | 0 | 1 | 200 | 3 | 0 | 0 | 0 |  |
+| jooble | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
+| lever | 2538 | 1853 | 60162 | 10 | 1 | 0 | 0 |  |
+| lever_eu | 126 | 83 | 3082 | 2 | 0 | 0 | 0 |  |
+| personio | 7471 | 2268 | 18372 | 1 | 0 | 0 | 0 | slowed down 35 times |
+| pinpoint | 968 | 573 | 12945 | 1 | 0 | 303 | 0 |  |
+| recruitee | 4225 | 457 | 8586 | 0 | 3 | 0 | 2 | asked to slow down 40 times; the rest waits for the next run |
+| remoteok | 0 | 1 | 100 | 0 | 0 | 0 | 0 |  |
+| remotive | 0 | 1 | 10 | 0 | 0 | 0 | 0 |  |
+| smartrecruiters | 2954 | 0 | 0 | 0 | 0 | 2952 | 0 | not read: robots.txt closes it |
+| teamtailor | 3852 | 640 | 7486 | 0 | 639 | 36 | 0 |  |
+| traffit | 564 | 439 | 6203 | 22 | 11 | 0 | 0 |  |
+| weworkremotely | 0 | 1 | 100 | 0 | 0 | 0 | 0 |  |
+| workable | 7498 | 631 | 8128 | 1 | 1 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 0 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
