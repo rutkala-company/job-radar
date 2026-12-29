@@ -1,5 +1,6 @@
 """Offline checks of the written report, through the whole daily run with a made-up job board."""
 import contextlib
+import datetime as dt
 import io
 import os
 import re
@@ -54,6 +55,21 @@ def test_every_offer_is_shown():
         assert section(text, "Roles: new today").count("https://x/") == 130
 
 
+def test_new_mark_lasts_the_whole_day():
+    with workplace():
+        report([offer(1)])
+        text = report([offer(1), offer(2)])          # a second run on the same day
+        assert "**Roles: 2 new, 0 still open." in text, text[:200]
+        run.TODAY += dt.timedelta(days=1)
+        try:
+            text = report([offer(1), offer(2), offer(3)])
+        finally:
+            run.TODAY -= dt.timedelta(days=1)
+        assert "**Roles: 1 new, 2 still open." in text, text[:200]
+        assert "https://x/3)" in section(text, "Roles: new today")
+
+
 if __name__ == "__main__":
     test_every_offer_is_shown()
+    test_new_mark_lasts_the_whole_day()
     print("report checks passed")
