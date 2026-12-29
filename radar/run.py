@@ -269,7 +269,7 @@ def main():
     save_json("data/matches.json", matches)
     new_set = set(new_ids)
     pick = lambda kind, new: by_score([k for k, v in matches.items()
-                                       if v.get("list", "roles") == kind and (k in new_set) == new])[:100]
+                                       if v.get("list", "roles") == kind and (k in new_set) == new])
     new_rows, open_rows = pick("roles", True), pick("roles", False)
     pt_new, pt_open = pick("parttime", True), pick("parttime", False)
     show = lambda rows, empty: table(rows) if rows else empty
