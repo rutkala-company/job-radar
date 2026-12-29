@@ -1,6 +1,6 @@
 # Initial specification
 
-Written on 29 December 2026 from `input.md` alone. It names the modules and what each does, not how. Nobody approves it; it shows what to research. F-numbers are the faults and W-numbers the owner's words in the input. What has no W-number here is observed in the product or proposed by Claude.
+Written on 29 December 2026 from `input.md` alone. It names the modules and what each does, not how. Nobody approves it; it shows what to research. F-numbers are the faults and W-numbers the owner's words in the input, and D-numbers the decisions Claude took there. What has no W-number here is observed in the product or proposed by Claude.
 
 - **Built** describes what the product does today.
 - **To settle** is what the full specification has to answer. Research comes first; only what it leaves open becomes a question to the owner.
@@ -17,7 +17,7 @@ To settle: when a company leaves the directory; how the directory shows how much
 ## Module: Offer collection
 Source: existing radar/sources.py, existing radar/feeds.py
 Built: reads the public offers of each known company and of ten job boards, and brings them into one form with title, place, link, date and text.
-To settle: what happens when a source stops for weeks (F-1); reading every page of a long list (F-7); offers without a date (F-8); which sources to add, since the owner wants as many as possible (W-3) and every industry (W-11); the keys that two boards wait for (F-5); how to read all companies in time now that robots.txt is asked first (F-15); whether the slower pace for Teamtailor is enough (F-14).
+To settle: what happens when a source stops for weeks (F-1); reading every page of a long list (F-7); offers without a date (F-8); which sources to add, since the owner wants as many as possible (W-3) and every industry (W-11); the keys that two boards wait for (F-5) and the right address for Jooble (F-17); how to read all companies in time now that robots.txt is asked first (F-15); whether the slower pace for Teamtailor is enough (F-14).
 
 ## Module: Reading rules
 Source: existing radar/http.py, existing AGENTS.md
@@ -26,8 +26,8 @@ To settle: the terms of use of each source, not only its robots.txt; who may dec
 
 ## Module: Matching
 Source: existing radar/match.py, existing profile.toml, existing profiles/lab.toml
-Built: decides by written rules whether an offer fits by role, topic, place, language and legal limits, and gives it a score. A second set of rules finds work that fits beside a current contract. More than one profile can be used.
-To settle: where the profile differs from the owner's words: contract type, clients from the United Kingdom and the United States, senior developer roles (F-16); the points and limits that Claude chose; whether the first list is still wanted; how well it judges, measured on offers a person has marked; whether the second profile (W-9) is still wanted, and why it finds nothing (F-6); settings that belong to one profile only (F-6).
+Built: decides by written rules whether an offer fits by role, topic, place, language and legal limits, and gives it a score. A second set of rules finds work that fits beside a current contract. More than one profile can be used, and each further one can be switched off; the laboratory search is off (D-2).
+To settle: where the profile differs from the owner's words: contract type, clients from the United Kingdom and the United States, senior developer roles (F-16); the points and limits that Claude chose; how well it judges, measured on offers a person has marked; when the laboratory search (W-9) comes back, which waits for Polish job boards (D-2); settings that belong to one profile only (F-6).
 
 ## Module: Offer memory
 Source: existing data/matches.json, existing radar/run.py
@@ -36,7 +36,7 @@ To settle: when an offer counts as gone (F-4); whether the person can mark an of
 
 ## Module: Report
 Source: existing radar/run.py, existing reports
-Built: one list for each profile with all new and open offers, the score, warnings, and a table of what was read.
+Built: one list for each profile with all new and open offers, parallel work first (D-1), the score, warnings, and a table of what was read.
 To settle: how a list of about 200 offers stays easy to read; a warning when a source gives nothing (F-1, F-9); how the report reaches the person, who has to open it on GitHub today; its look on a phone.
 
 ## Module: Operation
