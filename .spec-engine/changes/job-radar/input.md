@@ -112,7 +112,7 @@ Of the market part, the size of the companies, the world as the market and a bri
 
 ## Issues
 
-No open issues on 29 December 2026. Three were filed that day and closed by their repairs: issue 10 (F-2), issue 11 (F-3) and issue 14 (F-14). The other pull requests, 1 to 9 and 16, are about safety, rules, robots.txt, tests and this lifecycle; 17 to 20 bring this review, the first specification and the decisions D-1 and D-2.
+No open issues on 29 December 2026. Three were filed that day and closed by their repairs: issue 10 (F-2), issue 11 (F-3) and issue 14 (F-14). The other pull requests, 1 to 9 and 16, are about safety, rules, robots.txt, tests and this lifecycle; 17 to 22 bring this review, the first specification and the decisions D-1 and D-2; 23 and 24 are the repairs of F-17 and F-18.
 
 ## Modules and what they do today
 
@@ -157,7 +157,8 @@ Observed, each with its proof. F-2, F-3 and F-14 are repaired; the others go thr
 - **F-15 Fewer companies are read in one run.** Compared with the midday run of 29 December, before robots.txt was asked: BambooHR 6,669 instead of 9,781, Personio 2,268 instead of 4,353, Recruitee 457 instead of 717. The extra question takes time from the 30 minutes of each site (inferred). The rest is read in the following runs.
 - **F-16 The search profile differs from the owner's words** in the contract type, in clients from the United Kingdom and the United States, and in senior developer roles; see the table above.
 
-- **F-17 A Jooble key would search the wrong country.** The code asks `jooble.org`. Jooble says that each country address needs its own key and that one of `jooble.org` returns offers of the United States only ([its help page](https://jooblehelpcenter.freshdesk.com/en/support/solutions/articles/60001448238-rest-api-documentation), read on 29 December). So the key has to come from `pl.jooble.org`, and the code has to ask that address. No key is set, so nothing is lost today.
+- **F-17 A Jooble key would search the wrong country. Repaired on 29 December (pull request 23).** The code asked `jooble.org`. Jooble says that each country address needs its own key and that one of `jooble.org` returns offers of the United States only ([its help page](https://jooblehelpcenter.freshdesk.com/en/support/solutions/articles/60001448238-rest-api-documentation), read on 29 December). Now the code asks `pl.jooble.org`, and the key has to come from there. A real answer is not tested, because no key is set.
+- **F-18 Offers from Adzuna carried no label. Repaired on 29 December (pull request 24).** Its [terms](https://developer.adzuna.com/docs/terms_of_service) ask for its name with a link at each offer shown. No key is set, so none was ever shown without it.
 
 ## Wishes
 
