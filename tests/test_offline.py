@@ -200,6 +200,16 @@ def test_new_sources():
     h = F.hackernews()
     assert h and h[0]["company"] == "Acme" and h[0]["remote"] and P.evaluate(h[0]), h
     import os
+    # A Jooble key belongs to one country address; one of jooble.org gives offers of the United States only.
+    asked, before = [], F.get
+    F.get = lambda url, **kw: asked.append(url) or b'{"jobs": []}'
+    os.environ["JOOBLE_KEY"] = "k"
+    try:
+        F.jooble()
+    finally:
+        F.get = before
+        del os.environ["JOOBLE_KEY"]
+    assert set(asked) == {"https://pl.jooble.org/api/k"}, set(asked)
     os.environ.pop("ADZUNA_APP_ID", None)
     try:
         F.adzuna(); raise AssertionError("should skip without keys")
