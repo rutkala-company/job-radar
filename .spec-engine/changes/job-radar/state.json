@@ -8,6 +8,9 @@
   "steps": {
     "input": {
       "seal": "6b5d2605a88eaa873a047fe57843cea24102479556632bd1f9dc7718d40ec0a8"
+    },
+    "initial": {
+      "seal": "2725ea5625a68c1d1bb47a894f074d12f314c36523dae92f89af7c431386d4d4"
     }
   }
 }
