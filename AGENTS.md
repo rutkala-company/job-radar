@@ -25,7 +25,7 @@ python -m radar.discover --max-pages 1 --sites pinpoint
 
 A trial writes to `data/` and `reports/`. Run it in a separate clone, or check `git status` afterwards and restore those files.
 
-Run all tests before every pull request. The trials read real public sites, so keep them small. The `safety` check on GitHub does not run the tests.
+Run all tests before every pull request. The trials read real public sites, so keep them small. The `tests` check on GitHub runs all test files again on every pull request, without keys.
 
 ## What must not happen by accident
 
@@ -45,6 +45,6 @@ Run all tests before every pull request. The trials read real public sites, so k
 
 ## Changes
 
-- Work on a branch and open a pull request to `main`. The `safety` check must pass.
+- Work on a branch and open a pull request to `main`. The `safety` and `tests` checks must pass.
 - Pin every GitHub Action to a full commit SHA with its version in a comment.
 - The scheduled runs also push to `main`, so update your branch before merging.
