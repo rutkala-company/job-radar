@@ -1,0 +1,9 @@
+{
+  "change_id": "job-radar",
+  "kind": "existing",
+  "sets": [
+    "data-platform",
+    "reporting"
+  ],
+  "steps": {}
+}

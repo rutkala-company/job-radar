@@ -6,6 +6,8 @@ What the radar does, its sources and its settings are in [README.md](README.md).
 
 Follow the shared framework: [LIFECYCLE.md](https://github.com/rutkala-lab/spec-engine-template/blob/main/LIFECYCLE.md) in rutkala-lab/spec-engine-template. Where this file is stricter, this file wins.
 
+The product's documents are in `.spec-engine/changes/job-radar/`, one pull request for each step. The `gates` check runs the framework's step check at the commit named in `.github/workflows/gates.yml`; only its `close` command writes `state.json`. Until the backlog is approved there are no new features, only repairs of real faults.
+
 ## Commands
 
 Python 3.12 and one package without dependencies of its own. Run everything from the root of the repository.
@@ -45,6 +47,6 @@ Run all tests before every pull request. The trials read real public sites, so k
 
 ## Changes
 
-- Work on a branch and open a pull request to `main`. The `safety` and `tests` checks must pass.
+- Work on a branch and open a pull request to `main`. The `safety`, `tests` and `gates` checks must pass. They are not required by a rule of GitHub, because the scheduled runs push to `main` without a pull request.
 - Pin every GitHub Action to a full commit SHA with its version in a comment.
 - The scheduled runs also push to `main`, so update your branch before merging.
