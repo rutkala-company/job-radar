@@ -293,12 +293,13 @@ def main():
     pt_new, pt_open = pick("parttime", True), pick("parttime", False)
     show = lambda rows, empty: table(rows) if rows else empty
     lines = [f"# Job radar, {TODAY.isoformat()}", "",
-             f"**Roles: {len(new_rows)} new, {len(open_rows)} still open. "
-             f"Parallel work: {len(pt_new)} new, {len(pt_open)} still open.**", "",
-             "## Roles: new today", "", show(new_rows, "Nothing new today."), "",
+             # Parallel work first: decision D-1 in .spec-engine/changes/job-radar/input.md
+             f"**Parallel work: {len(pt_new)} new, {len(pt_open)} still open. "
+             f"Roles: {len(new_rows)} new, {len(open_rows)} still open.**", "",
              "## Parallel work (alongside the current contract): new today", "", show(pt_new, "Nothing new today."), "",
-             "## Roles: still open", "", show(open_rows, "None."), "",
+             "## Roles: new today", "", show(new_rows, "Nothing new today."), "",
              "## Parallel work: still open", "", show(pt_open, "None."), "",
+             "## Roles: still open", "", show(open_rows, "None."), "",
              "## What was read", "",
              "| Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |",
              "|---|---|---|---|---|---|---|---|---|"]
