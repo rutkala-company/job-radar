@@ -146,7 +146,7 @@ def adzuna():
     return out
 
 
-# ---- Jooble (needs a free key: JOOBLE_KEY) ------------------------------------
+# ---- Jooble (needs a free key of pl.jooble.org: JOOBLE_KEY; each country has its own) ---
 def jooble():
     key = os.environ.get("JOOBLE_KEY")
     if not key:
@@ -156,7 +156,7 @@ def jooble():
         for word in SEARCH_WORDS:
             body = json.dumps({"keywords": word, "location": loc, "page": "1"}).encode()
             try:
-                data = json.loads(get(f"https://jooble.org/api/{key}", data=body,
+                data = json.loads(get(f"https://pl.jooble.org/api/{key}", data=body,
                                       headers={"Content-Type": "application/json"}))
             except Exception:
                 continue
