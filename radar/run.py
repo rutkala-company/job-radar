@@ -16,7 +16,10 @@ LAKE = None   # set in main(); every job read is recorded there
 from .text import plain
 
 # Requests in parallel per site (default: --workers). Lower for sites that ask to slow down.
-PACE = {"greenhouse": 4, "workable": 2, "personio": 2, "recruitee": 3, "workday": 4, "bamboohr": 3}
+PACE = {"greenhouse": 4, "workable": 2, "personio": 2, "recruitee": 3, "workday": 4, "bamboohr": 3,
+        "teamtailor": 4}
+# So many companies in a row that were in use and now fail: the site blocks us, they did not all leave.
+BLOCK = 15
 TODAY = dt.date.today()
 DAY = TODAY.toordinal()
 
@@ -73,6 +76,13 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
     pace = {"pause_until": 0.0, "throttles": 0, "sample": site == "traffit"}
     lock = threading.Lock()
     workers = min(workers, PACE.get(site, workers))
+    row = []   # failures in a row, recorded only when a success shows that the site still answers
+
+    def record_gone():
+        for slug in row:
+            state[slug] = [DAY, state.get(slug, [0, 0])[1] + 1]
+        st["gone"] += len(row)
+        row.clear()
 
     def one(slug):
         wait = pace["pause_until"] - time.time()
@@ -116,10 +126,18 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
                 state[slug] = [DAY, fails]
                 st["closed"] += 1
                 continue
+            if err == "gone" and slug in state and fails < 3:
+                row.append(slug)
+                if len(row) == BLOCK:
+                    stop.set()
+                    st["stopped"] = f"refused {BLOCK} companies in a row that were in use; the rest waits for the next run"
+                continue
             if err:
                 state[slug] = [DAY, fails + 1]
                 st["gone" if err == "gone" else "errors"] += 1
                 continue
+            if len(row) < BLOCK:
+                record_gone()
             state[slug] = [DAY, 0]
             st["checked"] += 1
             st["jobs"] += len(jobs)
@@ -131,6 +149,8 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
                     found.append((j, m))
             if LAKE:
                 LAKE.add(site, slug, jobs)
+    if len(row) < BLOCK:
+        record_gone()
     if pace["throttles"] and not st["stopped"]:
         st["stopped"] = f"slowed down {pace['throttles']} times"
     if time.time() > deadline and not st["stopped"]:
