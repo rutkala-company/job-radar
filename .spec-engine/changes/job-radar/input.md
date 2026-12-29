@@ -4,10 +4,10 @@ Reviewed on 29 December 2026 at commit `f4bdafa`, by Claude. Tags: **observed** 
 
 ## Read, and not read in full
 
-- Read in full: all code, tests, workflows, settings, both search profiles, the README, AGENTS.md and the descriptions of the earlier pull requests.
-- Not read in full: the company lists, the stored states and the offers in `data/`, and the reports. Of these, scripts counted entries and compared days; Claude looked at samples.
-- Not reviewed: anything before 6 December 2026. The history in this repository starts there; an earlier copy lived in another repository.
-- Not checked: whether single offers were judged rightly, and the terms of use of each source. Only their robots.txt files were read, on 29 December.
+* Read in full: all code, tests, workflows, settings, both search profiles, the README, AGENTS.md and the descriptions of the earlier pull requests.
+* Not read in full: the company lists, the stored states and the offers in `data/`, and the reports. Of these, scripts counted entries and compared days; Claude looked at samples.
+* Not reviewed: anything before 6 December 2026. The history in this repository starts there; an earlier copy lived in another repository.
+* Not checked: whether single offers were judged rightly, and the terms of use of each source. Only their robots.txt files were read, on 29 December.
 
 ## What the product is for
 
