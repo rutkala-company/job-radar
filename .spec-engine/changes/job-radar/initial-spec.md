@@ -17,7 +17,7 @@ To settle: when a company leaves the directory; how the directory shows how much
 ## Module: Offer collection
 Source: existing radar/sources.py, existing radar/feeds.py
 Built: reads the public offers of each known company and of ten job boards, and brings them into one form with title, place, link, date and text.
-To settle: what happens when a source stops for weeks (F-1); reading every page of a long list (F-7); offers without a date (F-8); which sources to add, since the owner wants as many as possible (W-3) and every industry (W-11); the keys that two boards wait for (F-5) and the right address for Jooble (F-17); how to read all companies in time now that robots.txt is asked first (F-15); whether the slower pace for Teamtailor is enough (F-14).
+To settle: what happens when a source stops for weeks (F-1); reading every page of a long list (F-7); offers without a date (F-8); which sources to add, since the owner wants as many as possible (W-3) and every industry (W-11); the keys that two boards wait for (F-5); how to read all companies in time now that robots.txt is asked first (F-15); whether the slower pace for Teamtailor is enough (F-14).
 
 ## Module: Reading rules
 Source: existing radar/http.py, existing AGENTS.md
