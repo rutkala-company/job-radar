@@ -242,12 +242,10 @@ def main():
 
     # Merge with earlier matches; a job is "new" the first day it is seen.
     matches = load_json("data/matches.json", {})
-    new_ids = []
     for j, m in found:
         key = (j["url"] or j["id"]) + ("" if m["list"] == "roles" else "#" + m["list"])
         rec = matches.get(key)
         if not rec:
-            new_ids.append(key)
             rec = {"first_seen": TODAY.isoformat()}
         rec.update({"last_seen": TODAY.isoformat(), "title": j["title"], "company": j["company"],
                     "location": j["location"], "url": j["url"], "posted": j["posted"],
@@ -267,9 +265,10 @@ def main():
     for k in dupes:
         del matches[k]
     save_json("data/matches.json", matches)
-    new_set = set(new_ids)
+    # New for the whole day: a later run of the day writes the report again.
+    is_new = lambda v: v["first_seen"] == TODAY.isoformat()
     pick = lambda kind, new: by_score([k for k, v in matches.items()
-                                       if v.get("list", "roles") == kind and (k in new_set) == new])
+                                       if v.get("list", "roles") == kind and is_new(v) == new])
     new_rows, open_rows = pick("roles", True), pick("roles", False)
     pt_new, pt_open = pick("parttime", True), pick("parttime", False)
     show = lambda rows, empty: table(rows) if rows else empty
