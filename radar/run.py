@@ -8,7 +8,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from . import feeds, sources
-from .http import Gone, Refused, Throttled, get
+from .http import Closed, Gone, Refused, Throttled, get
 from .match import Group
 from .lake import Lake
 
@@ -67,7 +67,7 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
     if limit:
         due = due[:limit]
     st = stats[site] = {"companies": len(slugs), "checked": 0, "jobs": 0, "matches": 0,
-                        "gone": 0, "errors": 0, "stopped": ""}
+                        "gone": 0, "closed": 0, "errors": 0, "stopped": ""}
     deadline = time.time() + budget_s
     stop = threading.Event()
     pace = {"pause_until": 0.0, "throttles": 0, "sample": site == "traffit"}
@@ -90,6 +90,8 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
             return slug, parse(slug, raw), ""
         except Gone:
             return slug, None, "gone"
+        except Closed:
+            return slug, None, "closed"
         except Refused:
             return slug, None, "gone"
         except Throttled:
@@ -110,6 +112,10 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
             if err == "skip":
                 continue
             last, fails = state.get(slug, [0, 0])
+            if err == "closed":   # not a failure: asked again in its turn, in case the site opens
+                state[slug] = [DAY, fails]
+                st["closed"] += 1
+                continue
             if err:
                 state[slug] = [DAY, fails + 1]
                 st["gone" if err == "gone" else "errors"] += 1
@@ -129,6 +135,8 @@ def run_site(site, profile, budget_s, workers, limit, stats, found):
         st["stopped"] = f"slowed down {pace['throttles']} times"
     if time.time() > deadline and not st["stopped"]:
         st["stopped"] = "time budget reached; the rest is checked on the next runs"
+    if st["closed"] and not st["checked"] and not st["stopped"]:
+        st["stopped"] = "not read: robots.txt closes it"
     save_json(f"data/state/{site}.json", state)
 
 
@@ -166,9 +174,12 @@ def both(group, j):
 
 def run_feed(name, profile, stats, found):
     st = stats[name] = {"companies": 0, "checked": 1, "jobs": 0, "matches": 0,
-                        "gone": 0, "errors": 0, "stopped": ""}
+                        "gone": 0, "closed": 0, "errors": 0, "stopped": ""}
     try:
         jobs = feeds.FEEDS[name]()
+    except Closed as e:
+        st["checked"], st["closed"], st["stopped"] = 0, 1, str(e)[:120]
+        return
     except Exception as e:
         st["errors"], st["stopped"] = 1, f"{type(e).__name__}: {e}"[:80]
         return
@@ -270,11 +281,11 @@ def main():
              "## Roles: still open", "", show(open_rows, "None."), "",
              "## Parallel work: still open", "", show(pt_open, "None."), "",
              "## What was read", "",
-             "| Source | Companies known | Checked today | Jobs read | Matches | Gone | Errors | Note |",
-             "|---|---|---|---|---|---|---|---|"]
+             "| Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |",
+             "|---|---|---|---|---|---|---|---|---|"]
     for name, s in sorted(stats.items()):
         lines.append(f"| {name} | {s['companies']} | {s['checked']} | {s['jobs']} | {s['matches']} "
-                     f"| {s['gone']} | {s['errors']} | {cell(s['stopped'])} |")
+                     f"| {s['gone']} | {s['closed']} | {s['errors']} | {cell(s['stopped'])} |")
     report = "\n".join(lines) + "\n"
     os.makedirs("reports", exist_ok=True)
     for path in ("reports/latest.md", f"reports/{TODAY.isoformat()}.md"):

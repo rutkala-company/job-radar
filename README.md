@@ -43,6 +43,9 @@ Not covered: LinkedIn (its terms forbid automated collection) and boards without
   today come first tomorrow.
 - A company that no longer uses a site is retried once a month after three failures.
 - The location rule is strict on purpose: a job tied to another country is dropped, even if remote.
+- An address that the site's robots.txt closes is not read; the report counts them per source. This closes
+  SmartRecruiters as a whole and some companies on other sites. The few exceptions, each an interface the site
+  offers to programs, are listed with their reasons in `radar/http.py` (`ROBOTS_ANYWAY`).
 - Access is polite: one identified client, a few requests at a time, and a source is left alone for
   the rest of the run when it asks to slow down.
 
