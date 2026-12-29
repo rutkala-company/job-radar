@@ -30,6 +30,8 @@ Not covered: LinkedIn (its terms forbid automated collection) and boards without
 
 ## Use
 
+- **Switch a further search on or off:** `enabled` in its file in `profiles/`. The laboratory search is off since
+  29 December 2026; its older reports stay in `reports/lab/`.
 - **Change what it looks for:** edit `profile.toml` (roles, words, locations, minimum score).
 - **Run now:** Actions → Radar → Run workflow. Set "Companies per site" to 50 for a quick trial.
 - **Grow the company lists now:** Actions → Discover companies → Run workflow.

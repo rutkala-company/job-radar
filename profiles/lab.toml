@@ -1,6 +1,9 @@
 # Second profile: laboratory work. Same format as profile.toml.
 # Jobs are on site, so location means commuting distance, not remote work.
 name = "lab"
+# Switched off on 29 December 2026: no result in 33 reports, because the sources hardly carry such
+# offers. To switch it back on, write true.
+enabled = false
 label = "Laboratory jobs"
 search_words = ["laboratory", "laborant", "chemist", "chemik", "quality control", "kontrola jakości", "analityk"]
 min_score = 60

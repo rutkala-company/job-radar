@@ -44,6 +44,7 @@ class Profile:
         self.search_words = c.get("search_words", [])
         self.min_score = c["min_score"]
         self.keep_days = c["keep_days"]
+        self.enabled = c.get("enabled", True)
         self.max_age_days = c.get("max_age_days", 120)
         self.skip_companies = {x.lower() for x in c.get("skip_companies", [])}
         self.roles = [(r["name"], r["weight"], r["needs_context"], rx(r["title"])) for r in c["role"]]
@@ -219,12 +220,15 @@ class Profile:
 
 
 class Group:
-    """The main profile plus any extra ones in profiles/*.toml, evaluated in one pass over the jobs."""
+    """The main profile plus any extra ones in profiles/*.toml, evaluated in one pass over the jobs.
 
-    def __init__(self, main="profile.toml", extra_dir="profiles"):
+    An extra profile with `enabled = false` is left out, unless switched_off=True asks for it (tests)."""
+
+    def __init__(self, main="profile.toml", extra_dir="profiles", switched_off=False):
         import glob
         self.main = Profile(main)
-        self.extra = [Profile(p) for p in sorted(glob.glob(f"{extra_dir}/*.toml"))]
+        self.extra = [p for p in map(Profile, sorted(glob.glob(f"{extra_dir}/*.toml")))
+                      if p.enabled or switched_off]
         self.all = [self.main] + self.extra
         self.max_age_days = self.main.max_age_days
         self.keep_days = self.main.keep_days

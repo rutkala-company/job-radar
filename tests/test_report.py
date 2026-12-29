@@ -78,7 +78,20 @@ def test_parallel_work_comes_first():
         assert text.index("Parallel work: 0 new") < text.index("Roles: 1 new"), text[:200]
 
 
+def test_a_search_can_be_switched_off():
+    with workplace():
+        report([offer(1)])
+        assert not os.path.exists("reports/lab")
+        with open("profiles/lab.toml", encoding="utf-8") as f:
+            text = f.read()
+        with open("profiles/lab.toml", "w", encoding="utf-8") as f:
+            f.write(text.replace("enabled = false", "enabled = true"))
+        report([offer(1)])
+        assert os.path.exists("reports/lab/latest.md")
+
+
 if __name__ == "__main__":
+    test_a_search_can_be_switched_off()
     test_parallel_work_comes_first()
     test_every_offer_is_shown()
     test_new_mark_lasts_the_whole_day()
