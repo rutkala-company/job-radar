@@ -51,7 +51,7 @@ def section(text, title):
 def test_every_offer_is_shown():
     with workplace():
         text = report([offer(n) for n in range(130)])
-        assert "**Roles: 130 new, 0 still open." in text, text[:200]
+        assert "Roles: 130 new, 0 still open." in text, text[:200]
         assert section(text, "Roles: new today").count("https://x/") == 130
 
 
@@ -59,17 +59,27 @@ def test_new_mark_lasts_the_whole_day():
     with workplace():
         report([offer(1)])
         text = report([offer(1), offer(2)])          # a second run on the same day
-        assert "**Roles: 2 new, 0 still open." in text, text[:200]
+        assert "Roles: 2 new, 0 still open." in text, text[:200]
         run.TODAY += dt.timedelta(days=1)
         try:
             text = report([offer(1), offer(2), offer(3)])
         finally:
             run.TODAY -= dt.timedelta(days=1)
-        assert "**Roles: 1 new, 2 still open." in text, text[:200]
+        assert "Roles: 1 new, 2 still open." in text, text[:200]
         assert "https://x/3)" in section(text, "Roles: new today")
 
 
+def test_parallel_work_comes_first():
+    with workplace():
+        text = report([offer(1)])
+        assert re.findall(r"^## (.*)", text, re.M) == [
+            "Parallel work (alongside the current contract): new today", "Roles: new today",
+            "Parallel work: still open", "Roles: still open", "What was read"], text[:600]
+        assert text.index("Parallel work: 0 new") < text.index("Roles: 1 new"), text[:200]
+
+
 if __name__ == "__main__":
+    test_parallel_work_comes_first()
     test_every_offer_is_shown()
     test_new_mark_lasts_the_whole_day()
     print("report checks passed")
