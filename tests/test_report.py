@@ -90,7 +90,20 @@ def test_a_search_can_be_switched_off():
         assert os.path.exists("reports/lab/latest.md")
 
 
+def test_adzuna_offers_carry_its_label():
+    with workplace():
+        o = {**offer(1), "source": "adzuna", "url": "https://www.adzuna.pl/land/ad/1"}
+        text = report([o, offer(2)])
+        rows = [line for line in text.splitlines() if "| [Head of" in line]
+        label = [r for r in rows if "[![Adzuna](/reports/adzuna.svg)](https://www.adzuna.pl)" in r]
+        assert len(rows) == 2 and len(label) == 1 and "adzuna.pl/land/ad/1" in label[0], rows
+        with open("reports/adzuna.svg", encoding="utf-8") as f:
+            size = re.search(r'width="(\d+)" height="(\d+)"', f.read())
+        assert int(size[1]) >= 116 and int(size[2]) >= 23, size
+
+
 if __name__ == "__main__":
+    test_adzuna_offers_carry_its_label()
     test_a_search_can_be_switched_off()
     test_parallel_work_comes_first()
     test_every_offer_is_shown()
