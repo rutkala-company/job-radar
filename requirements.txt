@@ -1,0 +1,3 @@
+# robots.txt rules (RFC 9309) from the shared Python helpers of rutkala-lab, version 1.0.0
+rutkala-lab-parts @ https://github.com/rutkala-lab/spec-engine-template/archive/e84900c34a99cfe61deab874853cbfbe922ff031.tar.gz#subdirectory=python \
+    --hash=sha256:1ba785e187b32ddd6c3f48b274f123d94feeaa9b3d4f70ae8f23ba178b7af7d1

@@ -8,11 +8,13 @@ Follow the shared framework: [LIFECYCLE.md](https://github.com/rutkala-lab/spec-
 
 ## Commands
 
-Python 3.12, standard library only: there is nothing to install. Run everything from the root of the repository.
+Python 3.12 and one package without dependencies of its own. Run everything from the root of the repository.
 
 ```sh
+pip install --require-hashes -r requirements.txt
+
 # all tests, offline
-PYTHONPATH=. python tests/test_offline.py && PYTHONPATH=. python tests/test_lab.py && PYTHONPATH=. python tests/test_market.py
+PYTHONPATH=. python tests/test_offline.py && PYTHONPATH=. python tests/test_lab.py && PYTHONPATH=. python tests/test_market.py && PYTHONPATH=. python tests/test_robots.py
 
 # small trial of the daily run
 python -m radar.run --limit 2 --budget-min 2 --no-lake
@@ -32,6 +34,7 @@ Run all tests before every pull request. The trials read real public sites, so k
 - **Trial results in a commit.** `data/` and `reports/` are written by the scheduled runs. Leave them out of commits, except companies added by hand in `data/companies/`.
 - **Private information in public.** This repository, its reports and its workflow logs are public. Never add client names, contacts, applications, rates or personal notes. The output of `market/` goes to a private folder outside the repository.
 - **Too many requests.** Keep the limits in `radar/http.py` and `PACE` in `radar/run.py`. Do not add sources that forbid automated collection.
+- **Reading what a site closes.** Every request goes through `get` in `radar/http.py`, which asks the site's robots.txt first. Never go around it. An exception goes into `ROBOTS_ANYWAY` with its reason, only when the site itself offers the address to programs.
 
 ## Keys
 
