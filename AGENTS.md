@@ -16,7 +16,7 @@ Python 3.12 and one package without dependencies of its own. Run everything from
 pip install --require-hashes -r requirements.txt
 
 # all tests, offline
-PYTHONPATH=. python tests/test_offline.py && PYTHONPATH=. python tests/test_lab.py && PYTHONPATH=. python tests/test_market.py && PYTHONPATH=. python tests/test_robots.py
+PYTHONPATH=. python tests/test_offline.py && PYTHONPATH=. python tests/test_lab.py && PYTHONPATH=. python tests/test_market.py && PYTHONPATH=. python tests/test_robots.py && PYTHONPATH=. python tests/test_report.py
 
 # small trial of the daily run
 python -m radar.run --limit 2 --budget-min 2 --no-lake
