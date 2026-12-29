@@ -2,7 +2,7 @@
 
 Written on 29 December 2026 at commit `f4bdafa`, by Claude; brought up to date the same day at commit `1d02344`. Tags: **observed** (a file, a run or a stored result shows it), **owner** (the owner wrote it), **reported** (another Claude says the owner said it), **assumed** (Claude chose it; the owner has not said it), **inferred** (Claude's reading of the facts).
 
-The owner's words come from private chats. This repository is public, so it gives only the date, the sense and a number (W-1 to W-15). The quotes and links are in the private file `job-radar/owner-words.md` of the project.
+The owner's words come from private chats. This repository is public, so it gives only the date, the sense and a number (W-1 to W-16). The quotes and links are in the private file `job-radar/owner-words.md` of the project.
 
 ## 1. The idea in one paragraph
 
@@ -28,11 +28,9 @@ The sections "Files" to "Faults" below, from the repository, its runs and its is
 
 ## 5. Open questions
 
-* Is the first list (main roles) still wanted, or only the second (parallel work)? The goals of 29 December name only the second (W-13); those of 10 December named both (W-15).
-* Is the laboratory search still wanted? It has found nothing in 33 reports (F-6).
-* Will the owner add the free keys of Adzuna and Jooble and the storage for the archive? The owner agreed to the archive (W-11) and asked for more sources (W-3); none of the keys was ever set up (F-5).
+* The keys of Adzuna and Jooble and the storage for the archive. The owner agreed to the archive (W-11) and asked for more sources (W-3); none was ever set up (F-5). They need new access, so only the owner can do it.
 
-They are asked in step 2.4, if the research does not answer them. Whether the client part stays here or becomes its own product is for Claude to propose in the specification.
+Whether the client part stays here or becomes its own product is for Claude to propose in the specification.
 
 ## 6. Constraints
 
@@ -41,11 +39,18 @@ They are asked in step 2.4, if the research does not answer them. Whether the cl
 * Every source is read politely and only where the site allows it (assumed, `radar/http.py`).
 * Keys exist only as GitHub secrets (assumed, `AGENTS.md`).
 * The whole lifecycle, with no step left out (owner, 29 December, W-14). Until it has caught up, no new features, only repairs of faults (reported).
-* Claude decides technical matters; money, access, publishing and what the product does stay with the owner (reported).
+* Claude takes the decisions it recommends, and the owner checks the product in use, not the texts before (owner, 29 December, W-16). Money above the limits, new access, permanent deleting, contacting people and facts only the owner knows stay with the owner (W-16).
 
 ## 7. What "done" means
 
 The owner has given no measure. What the words above ask for: thousands of companies read every day by code (W-1), as many sources as possible (W-3), the full solution (W-2). How many fitting offers may be missed, and how many shown may be unfit, is open; the specification has to propose it.
+
+## Decisions by Claude
+
+Taken on the basis of W-16. The owner has not reviewed them; each can be turned back.
+
+* **D-1, 29 December 2026: both lists stay, parallel work comes first** in the report. Reason: the goals of 29 December name parallel work (W-13), those of 10 December name main roles too (W-15). Done in pull request 19.
+* **D-2, 29 December 2026: the laboratory search is switched off** until Polish job boards are covered. Reason: nothing found in 33 reports (F-6). Settings and tests stay; `enabled = true` in `profiles/lab.toml` switches it back on. Done in pull request 20.
 
 ## The search profile against the owner's words
 
@@ -90,7 +95,7 @@ Of the market part, the size of the companies, the world as the market and a bri
 - radar/__init__.py | Empty
 - market | Ranks companies from an open dataset, reads their Power BI maturity from text, drafts a brief; run by hand only
 - profile.toml | The main search profile: roles, words, places, languages, signals of parallel work, points
-- profiles/lab.toml | A second search profile: on-site laboratory work in one commuting area
+- profiles/lab.toml | A second search profile: on-site laboratory work in one commuting area; switched off (D-2)
 - tests | Five offline test files: reading of formats, matching, archive, market part, robots.txt, report
 - data/companies | Known companies of each recruiting site, 70,074 lines
 - data/state | For each company the day it was last read and its failures in a row
@@ -107,7 +112,7 @@ Of the market part, the size of the companies, the world as the market and a bri
 
 ## Issues
 
-No open issues on 29 December 2026. Three were filed that day and closed by their repairs: issue 10 (F-2), issue 11 (F-3) and issue 14 (F-14). The other pull requests, 1 to 9 and 16, are about safety, rules, robots.txt, tests and this lifecycle.
+No open issues on 29 December 2026. Three were filed that day and closed by their repairs: issue 10 (F-2), issue 11 (F-3) and issue 14 (F-14). The other pull requests, 1 to 9 and 16, are about safety, rules, robots.txt, tests and this lifecycle; 17 to 20 bring this review, the first specification and the decisions D-1 and D-2.
 
 ## Modules and what they do today
 
@@ -140,7 +145,7 @@ Observed, each with its proof. F-2, F-3 and F-14 are repaired; the others go thr
 - **F-3 "New today" means new in the last run. Repaired on 29 December (issue 11, pull request 13).** The second run of a day overwrites the report. On 29 December the first run had 5 new roles and the second 2; the first five were no longer marked as new.
 - **F-4 "Still open" can be gone.** 81 of 274 offers in the list were not seen on the last day, some for two weeks. The report does not say so.
 - **F-5 The archive does not exist.** The README describes it as working. The run says "job lake skipped: no R2 keys". The owner agreed to it on 27 November (W-11); the storage and the keys were never set up. Adzuna and Jooble are skipped for the same reason.
-- **F-6 The second profile has found nothing.** 0 matches in all 33 reports. Its own setting of 21 days is ignored; the 14 days of the main profile hold for all (`radar/run.py`).
+- **F-6 The second profile has found nothing; switched off since (D-2).** 0 matches in all 33 reports. Its own setting of 21 days is ignored; the 14 days of the main profile hold for all (`radar/run.py`).
 - **F-7 Only first pages are read.** Traffit 100 offers for a company, SmartRecruiters 100 until it was closed, Workday 20 for each search word. More are missed without a note.
 - **F-8 Some sources give no date.** For six sources the code passes none on (Arbeitnow, Himalayas, We Work Remotely, BambooHR, Pinpoint, Freelancer.com), so the age limit does not work for them. Greenhouse gives the day of the last change, not of publishing.
 - **F-9 Failed searches are silent.** For Adzuna and Jooble a failed request is skipped and counted nowhere (`radar/feeds.py`).
@@ -151,6 +156,8 @@ Observed, each with its proof. F-2, F-3 and F-14 are repaired; the others go thr
 - **F-14 A block was taken for companies that left. Repaired on 29 December (issue 14, pull request 15).** Since robots.txt is asked first, the site of each Teamtailor company got twice the requests. In the last run of 29 December, 639 of 1,315 Teamtailor companies were stored as gone; six tried by hand answered normally. That the site refused because of the number of requests is inferred. Now the site is left alone after 15 such answers in a row, and is asked more slowly. The next scheduled runs have to show whether the slower pace is enough.
 - **F-15 Fewer companies are read in one run.** Compared with the midday run of 29 December, before robots.txt was asked: BambooHR 6,669 instead of 9,781, Personio 2,268 instead of 4,353, Recruitee 457 instead of 717. The extra question takes time from the 30 minutes of each site (inferred). The rest is read in the following runs.
 - **F-16 The search profile differs from the owner's words** in the contract type, in clients from the United Kingdom and the United States, and in senior developer roles; see the table above.
+
+- **F-17 A Jooble key would search the wrong country.** The code asks `jooble.org`. Jooble says that each country address needs its own key and that one of `jooble.org` returns offers of the United States only ([its help page](https://jooblehelpcenter.freshdesk.com/en/support/solutions/articles/60001448238-rest-api-documentation), read on 29 December). So the key has to come from `pl.jooble.org`, and the code has to ask that address. No key is set, so nothing is lost today.
 
 ## Wishes
 
