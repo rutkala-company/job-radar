@@ -5,6 +5,7 @@ import json
 import os
 import threading
 import time
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 from . import feeds, sources
@@ -216,11 +217,27 @@ def cell(s):
     return str(s).replace("|", "/").replace("\n", " ")
 
 
+# Adzuna's terms ask for its name, at least 116 x 23 pixels and with a link, at each of its offers:
+# developer.adzuna.com/docs/terms_of_service, "API user obligations", read on 29 December 2026.
+ADZUNA_LABEL = """<svg xmlns="http://www.w3.org/2000/svg" width="140" height="28" role="img" aria-label="Adzuna">
+<rect width="140" height="28" rx="4" fill="#fff" stroke="#279b37"/>
+<text x="70" y="21" text-anchor="middle" textLength="120" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1b7a2a">Adzuna</text>
+</svg>
+"""
+
+
+def label(row):
+    if row["source"] != "adzuna":
+        return ""
+    host = urllib.parse.urlsplit(row["url"]).netloc
+    return f" [![Adzuna](/reports/adzuna.svg)](https://{host if 'adzuna.' in host else 'www.adzuna.pl'})"
+
+
 def table(rows):
     out = ["| Score | Role | Company | Where | Posted | Notes |", "|---|---|---|---|---|---|"]
     for r in rows:
         notes = "; ".join(r["flags"]) if r["flags"] else ""
-        out.append(f"| {r['score']} | [{cell(r['title'])}]({r['url']}) | {cell(r['company'])} "
+        out.append(f"| {r['score']} | [{cell(r['title'])}]({r['url']}) | {cell(r['company'])}{label(r)} "
                    f"| {cell(r['where'])}: {cell(r['location'])[:60]} | {r['posted']} | {cell(notes)} |")
     return "\n".join(out)
 
@@ -308,6 +325,8 @@ def main():
                      f"| {s['gone']} | {s['closed']} | {s['errors']} | {cell(s['stopped'])} |")
     report = "\n".join(lines) + "\n"
     os.makedirs("reports", exist_ok=True)
+    with open("reports/adzuna.svg", "w", encoding="utf-8") as f:
+        f.write(ADZUNA_LABEL)
     for path in ("reports/latest.md", f"reports/{TODAY.isoformat()}.md"):
         with open(path, "w", encoding="utf-8") as f:
             f.write(report)
