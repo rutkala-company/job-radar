@@ -1,0 +1,34 @@
+# Checks the steps of LIFECYCLE.md (rutkala-lab/spec-engine-template) for the documents in .spec-engine/changes/job-radar.
+name: gates
+on:
+  pull_request:
+permissions:
+  contents: read
+  issues: read
+jobs:
+  gates:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: rutkala-lab/spec-engine-template
+          ref: 41289e7c6add568531c2ae8439bf912165ac8222 # the framework at one exact commit
+          path: .framework
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - name: Build the step check
+        working-directory: .framework
+        run: npm ci --ignore-scripts && npx tsc
+      - name: List the open issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq '.[] | select(.pull_request | not) | .number' > "$RUNNER_TEMP/issues.txt"
+      - name: Check the steps
+        run: node .framework/dist/src/gates/main.js check --change .spec-engine/changes/job-radar --issues "$RUNNER_TEMP/issues.txt" --base "origin/$GITHUB_BASE_REF"
