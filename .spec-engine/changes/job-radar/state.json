@@ -5,5 +5,9 @@
     "data-platform",
     "reporting"
   ],
-  "steps": {}
+  "steps": {
+    "input": {
+      "seal": "a8c78442b66d728ef8959563dc890738be7044b168af1c1ff671a464190a4aea"
+    }
+  }
 }
