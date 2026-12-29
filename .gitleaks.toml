@@ -1,0 +1,10 @@
+# Exceptions of the search for keys (gitleaks). Add one only after making sure that the finding is no key.
+[extend]
+useDefault = true
+
+# The state of the job sites names every company by its id there; two of the ids are 40 hexadecimal signs, which look
+# like a Sourcegraph token (checked 29 Dec 2026).
+[[allowlists]]
+condition = "AND"
+paths = ['''^data/state/[a-z_]+\.json$''']
+regexes = ['''^[0-9a-f]{40}$''']
