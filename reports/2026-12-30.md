@@ -1,17 +1,21 @@
 # Job radar, 2026-12-30
 
-**Parallel work: 0 new, 60 still open. Roles: 2 new, 212 still open.**
+**Parallel work: 1 new, 60 still open. Roles: 4 new, 212 still open.**
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 86 | [AI-First Statistician, Predictive Analytics (Contract)](https://himalayas.app/companies/marketfully/jobs/ai-first-statistician-predictive-analytics-contract?utm_source=api) | MarketFully | Poland, remote: Poland |  | freelance / contract: "contract"; freelance / contract (in text): "independent contractor" |
 
 ## Roles: new today
 
 | Score | Role | Company | Where | Posted | Notes |
 |---|---|---|---|---|---|
+| 72 | [AI Evaluation Expert: Strategy & Management Consulting](https://apply.workable.com/j/AE4FF0D42C) | toloka-ai | Poland, remote: Poznań, Greater Poland Voivodeship, Poland | 2026-12-29 |  |
 | 60 | [Business Development Manager, Analytics & Design](https://scandiweb.pinpointhq.com/en/postings/ac4105de-89b6-4919-ab9b-c2993ecb5eaf) | scandiweb | Remote, Europe or worldwide: Europe (remote) |  |  |
 | 50 | [Senior Microsoft Power BI Developer](https://weworkremotely.com/remote-jobs/proxify-ab-senior-microsoft-power-bi-developer-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs) | Proxify AB | Remote, Europe or worldwide: Anywhere in the World |  |  |
+| 45 | [AI Technical Enablement Specialist](https://quadmark.bamboohr.com/careers/87) | quadmark | Remote, region not stated: (remote) |  |  |
 
 ## Parallel work: still open
 
@@ -300,26 +304,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |
 |---|---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1445 | 0 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3885 | 62778 | 25 | 8 | 0 | 0 |  |
-| bamboohr | 12656 | 6419 | 33179 | 19 | 0 | 0 | 9 | time budget reached; the rest is checked on the next runs |
-| breezy | 3865 | 2740 | 25880 | 2 | 5 | 0 | 0 |  |
-| freelancer | 0 | 1 | 46 | 6 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7622 | 210827 | 85 | 13 | 0 | 0 | slowed down 32 times |
+| arbeitnow | 0 | 1 | 1394 | 0 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3885 | 62954 | 25 | 5 | 0 | 0 |  |
+| bamboohr | 12656 | 8512 | 44410 | 26 | 0 | 0 | 10 | time budget reached; the rest is checked on the next runs |
+| breezy | 3865 | 2738 | 25708 | 2 | 4 | 0 | 0 |  |
+| freelancer | 0 | 1 | 52 | 6 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7613 | 210318 | 86 | 7 | 0 | 0 | slowed down 39 times |
 | hackernews | 0 | 1 | 702 | 0 | 0 | 0 | 0 |  |
-| himalayas | 0 | 1 | 200 | 0 | 0 | 0 | 0 |  |
+| himalayas | 0 | 1 | 200 | 1 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 3 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1848 | 60442 | 10 | 5 | 0 | 0 |  |
-| lever_eu | 126 | 83 | 3081 | 2 | 0 | 0 | 0 |  |
-| personio | 7471 | 2238 | 18176 | 1 | 2 | 2 | 0 | slowed down 37 times |
-| pinpoint | 968 | 574 | 12925 | 2 | 0 | 302 | 0 |  |
-| recruitee | 4225 | 440 | 9722 | 0 | 4 | 0 | 3 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1848 | 59874 | 10 | 5 | 0 | 0 |  |
+| lever_eu | 126 | 83 | 3086 | 2 | 0 | 0 | 0 |  |
+| personio | 7471 | 2215 | 17217 | 1 | 0 | 5 | 0 | slowed down 37 times |
+| pinpoint | 968 | 574 | 12906 | 2 | 0 | 302 | 0 |  |
+| recruitee | 4225 | 449 | 7834 | 5 | 1 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 10 | 0 | 0 | 0 | 0 |  |
 | smartrecruiters | 2954 | 0 | 0 | 0 | 0 | 2952 | 0 | not read: robots.txt closes it |
-| teamtailor | 3852 | 1237 | 14921 | 0 | 2 | 76 | 2 |  |
-| traffit | 564 | 439 | 6199 | 22 | 0 | 0 | 0 |  |
+| teamtailor | 3852 | 1234 | 14891 | 0 | 3 | 76 | 2 |  |
+| traffit | 564 | 439 | 6156 | 22 | 0 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 | 0 |  |
-| workable | 7498 | 714 | 12357 | 1 | 11 | 0 | 0 | slowed down 38 times |
-| workday | 6443 | 5 | 9 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 603 | 11951 | 6 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 0 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
