@@ -1,6 +1,6 @@
 # Job radar, 2026-12-31
 
-**Parallel work: 0 new, 59 still open. Roles: 0 new, 201 still open.**
+**Parallel work: 0 new, 59 still open. Roles: 1 new, 201 still open.**
 
 ## Parallel work (alongside the current contract): new today
 
@@ -8,7 +8,9 @@ Nothing new today.
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 78 | [Senior Solution Architect (GCP, Data & AI)](https://himalayas.app/companies/sopra-steria/jobs/senior-solution-architect-gcp-data-ai?utm_source=api) | Sopra Steria | Poland, remote: Poland |  |  |
 
 ## Parallel work: still open
 
@@ -58,7 +60,7 @@ Nothing new today.
 | 60 | [Data Analyst](https://www.talkspace.com/careers/job?gh_jid=6214066004) | talkspace | Remote, other timezone, open to people abroad: New York, NY (Remote) / Talkspace | 2026-12-18 | other timezone (late-afternoon work): "eastern hours" |
 | 59 | [Senior Business Data Analyst](https://arkatechture.pinpointhq.com/en/postings/9aa43238-5be2-4da3-893d-8da9474fa620) | arkatechture | Remote, region not stated: Remote (remote) |  | audit / assessment: "auditing reports" |
 | 59 | [Sr. Project Controls Analyst](https://senecaholdings.com/jobs/?gh_jid=4755002005) | shinvestmentsllc | Remote, region not stated: Remote | 2026-11-20 | part-time: "30 hours a week" |
-| 58 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-21 | short-term (up to 12 months): "temporary" |
+| 58 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-31 | short-term (up to 12 months): "temporary" |
 | 57 | [Grants and Reporting Manager](https://meritamerica.org/join-our-team/open-roles/?gh_jid=6300150004) | meritamerica | Remote, region not stated: Remote | 2026-12-18 | part-time: "part-time" |
 | 57 | [Analytics Developer (8-Month Term)](https://npffpn.bamboohr.com/careers/125) | npffpn | Remote, region not stated: (remote) |  | freelance / contract: "contract"; short-term (up to 12 months): "8-month term) / term contract" |
 | 56 | [HR Data Project - Product Owner / Business analyst](https://jobs.lever.co/margo-group/1c6deb27-c035-4540-bcf3-09a796443536) | margo-group | Poland, office or hybrid: Warsaw (hybrid) | 2026-09-28 | freelance / contract: "contract" |
@@ -178,7 +180,7 @@ Nothing new today.
 | 57 | [People Controlling and Analytics Manager (m/f/d)](https://jobs.eu.lever.co/unzer/ac31ca0f-6e7a-4407-95da-919d5cb936ea) | unzer | Text says remote from Poland or Europe: Some Unzer Locations (hybrid) | 2026-10-12 |  |
 | 57 | [Digital Analytics Manager (m/f/d) - Maternity cover](https://jobs.smartrecruiters.com/redcare-pharmacy/744000160544194) | redcare-pharmacy | Text says remote from Poland or Europe: Cologne, de | 2026-11-09 |  |
 | 57 | [Technical Product Manager, CRM & Communications Platform](https://www.outsideinc.com/openings?gh_jid=5425061008) | outside | Remote, region not stated: Remote | 2026-12-03 |  |
-| 56 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-21 | office days |
+| 56 | [Product Manager – Contact Centre Supervisor Experience and Insights](https://job-boards.greenhouse.io/vonage/jobs/8963576002) | vonage | Poland, office or hybrid: Poland / Wroclaw, Poland (Hybrid) | 2026-12-31 | office days |
 | 56 | [Solution Architect](https://jobs.ashbyhq.com/altimate/4b91810a-5b64-43bc-9918-837a92db5206) | altimate | Remote, region not stated: Remote | 2026-10-15 |  |
 | 56 | [Senior Product Manager - Growth Acquisition](https://jobs.ashbyhq.com/kin/04551bb5-55d2-4713-8c60-2b03232297a8) | kin | Remote, region not stated: Remote | 2026-12-08 |  |
 | 56 | [Staff Data Product Manager](https://jobs.ashbyhq.com/talkiatry/5cc505aa-ef66-46f8-986c-a2422407bc9b) | talkiatry | Remote, region not stated: Remote | 2026-12-08 |  |
@@ -285,26 +287,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |
 |---|---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1387 | 0 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3885 | 62838 | 25 | 8 | 0 | 0 |  |
-| bamboohr | 12656 | 6408 | 33127 | 18 | 0 | 0 | 16 | time budget reached; the rest is checked on the next runs |
-| breezy | 3865 | 2738 | 25744 | 2 | 5 | 0 | 0 |  |
-| freelancer | 0 | 1 | 50 | 6 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7029 | 192173 | 72 | 48 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| arbeitnow | 0 | 1 | 1393 | 0 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3881 | 62804 | 25 | 5 | 0 | 0 |  |
+| bamboohr | 12656 | 9764 | 50377 | 28 | 0 | 0 | 16 |  |
+| breezy | 3865 | 2738 | 25711 | 2 | 2 | 0 | 0 |  |
+| freelancer | 0 | 1 | 48 | 6 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7584 | 210488 | 80 | 40 | 0 | 0 | slowed down 31 times |
 | hackernews | 0 | 1 | 702 | 0 | 0 | 0 | 0 |  |
-| himalayas | 0 | 1 | 200 | 0 | 0 | 0 | 0 |  |
+| himalayas | 0 | 1 | 200 | 1 | 0 | 0 | 0 |  |
 | jobicy | 0 | 1 | 200 | 3 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1848 | 59921 | 10 | 38 | 0 | 0 |  |
-| lever_eu | 126 | 83 | 3076 | 2 | 2 | 0 | 0 |  |
-| personio | 7471 | 2293 | 18527 | 1 | 0 | 2 | 0 | slowed down 38 times |
-| pinpoint | 968 | 574 | 12873 | 2 | 0 | 302 | 0 |  |
-| recruitee | 4225 | 398 | 6322 | 0 | 19 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1848 | 59724 | 10 | 0 | 0 | 0 |  |
+| lever_eu | 126 | 83 | 3076 | 2 | 0 | 0 | 0 |  |
+| personio | 7471 | 2228 | 17841 | 1 | 0 | 6 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 968 | 574 | 12883 | 2 | 0 | 302 | 0 |  |
+| recruitee | 4225 | 366 | 6017 | 0 | 1 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 9 | 0 | 0 | 0 | 0 |  |
 | smartrecruiters | 2954 | 0 | 0 | 0 | 0 | 2952 | 0 | not read: robots.txt closes it |
-| teamtailor | 3852 | 1233 | 14889 | 0 | 6 | 76 | 0 |  |
-| traffit | 564 | 439 | 6152 | 22 | 0 | 0 | 0 |  |
+| teamtailor | 3852 | 666 | 7777 | 0 | 3 | 38 | 0 | refused 15 companies in a row that were in use; the rest waits for the next run |
+| traffit | 564 | 439 | 6147 | 21 | 0 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 | 0 |  |
-| workable | 7498 | 0 | 0 | 0 | 21 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 2 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 503 | 11399 | 1 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 0 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
