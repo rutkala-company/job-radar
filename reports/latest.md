@@ -1,14 +1,18 @@
 # Job radar, 2027-01-01
 
-**Parallel work: 0 new, 56 still open. Roles: 0 new, 192 still open.**
+**Parallel work: 1 new, 56 still open. Roles: 1 new, 192 still open.**
 
 ## Parallel work (alongside the current contract): new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 94 | [Lead Business Analyst – Freelance](https://jobicy.com/jobs/174307-lead-business-analyst-freelance) | Lingaro | Poland, remote: Poland | 2027-01-01 | part-time: "part-time"; freelance / contract: "freelance"; freelance / contract (in text): "freelance" |
 
 ## Roles: new today
 
-Nothing new today.
+| Score | Role | Company | Where | Posted | Notes |
+|---|---|---|---|---|---|
+| 59 | [Lead Business Analyst – Freelance](https://jobicy.com/jobs/174307-lead-business-analyst-freelance) | Lingaro | Poland, remote: Poland | 2027-01-01 |  |
 
 ## Parallel work: still open
 
@@ -273,26 +277,26 @@ Nothing new today.
 | Source | Companies known | Checked today | Jobs read | Matches | Gone | Closed by robots.txt | Errors | Note |
 |---|---|---|---|---|---|---|---|---|
 | adzuna | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no ADZUNA_APP_ID / ADZUNA_APP_KEY secret: skipped |
-| arbeitnow | 0 | 1 | 1374 | 0 | 0 | 0 | 0 |  |
-| ashby | 4983 | 3880 | 62773 | 25 | 8 | 0 | 0 |  |
-| bamboohr | 12656 | 9404 | 48333 | 28 | 0 | 0 | 19 | time budget reached; the rest is checked on the next runs |
-| breezy | 3865 | 2735 | 25705 | 2 | 3 | 0 | 0 |  |
-| freelancer | 0 | 1 | 48 | 5 | 0 | 0 | 0 |  |
-| greenhouse | 11931 | 7288 | 202569 | 77 | 61 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| arbeitnow | 0 | 1 | 1358 | 0 | 0 | 0 | 0 |  |
+| ashby | 4983 | 3880 | 62765 | 25 | 5 | 0 | 0 |  |
+| bamboohr | 12656 | 9755 | 50361 | 28 | 0 | 0 | 13 |  |
+| breezy | 3865 | 2734 | 25702 | 2 | 4 | 0 | 0 |  |
+| freelancer | 0 | 1 | 43 | 5 | 0 | 0 | 0 |  |
+| greenhouse | 11931 | 7572 | 210020 | 80 | 15 | 0 | 0 | slowed down 31 times |
 | hackernews | 0 | 1 | 702 | 0 | 0 | 0 | 0 |  |
 | himalayas | 0 | 1 | 200 | 0 | 0 | 0 | 0 |  |
-| jobicy | 0 | 1 | 200 | 3 | 0 | 0 | 0 |  |
+| jobicy | 0 | 1 | 200 | 5 | 0 | 0 | 0 |  |
 | jooble | 0 | 1 | 0 | 0 | 0 | 0 | 1 | RuntimeError: no JOOBLE_KEY secret: skipped |
-| lever | 2538 | 1846 | 59695 | 10 | 8 | 0 | 0 |  |
-| lever_eu | 126 | 83 | 3060 | 2 | 0 | 0 | 0 |  |
-| personio | 7471 | 2067 | 16690 | 1 | 0 | 9 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| pinpoint | 968 | 574 | 12730 | 2 | 0 | 302 | 0 |  |
-| recruitee | 4225 | 452 | 8106 | 1 | 4 | 0 | 2 | asked to slow down 40 times; the rest waits for the next run |
+| lever | 2538 | 1846 | 59717 | 10 | 2 | 0 | 0 |  |
+| lever_eu | 126 | 83 | 3061 | 2 | 0 | 0 | 0 |  |
+| personio | 7471 | 2181 | 17113 | 1 | 0 | 6 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| pinpoint | 968 | 574 | 12731 | 2 | 0 | 302 | 0 |  |
+| recruitee | 4225 | 361 | 4478 | 0 | 0 | 0 | 1 | asked to slow down 40 times; the rest waits for the next run |
 | remoteok | 0 | 1 | 100 | 0 | 0 | 0 | 0 |  |
 | remotive | 0 | 1 | 9 | 0 | 0 | 0 | 0 |  |
 | smartrecruiters | 2954 | 0 | 0 | 0 | 0 | 2952 | 0 | not read: robots.txt closes it |
-| teamtailor | 3852 | 1231 | 14781 | 0 | 6 | 76 | 0 |  |
-| traffit | 564 | 439 | 6129 | 21 | 0 | 0 | 0 |  |
+| teamtailor | 3852 | 788 | 9206 | 0 | 2 | 48 | 0 | refused 15 companies in a row that were in use; the rest waits for the next run |
+| traffit | 564 | 439 | 6128 | 21 | 0 | 0 | 0 |  |
 | weworkremotely | 0 | 1 | 100 | 1 | 0 | 0 | 0 |  |
-| workable | 7498 | 622 | 12888 | 2 | 11 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
-| workday | 6443 | 1 | 1 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workable | 7498 | 591 | 5343 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
+| workday | 6443 | 1 | 0 | 0 | 0 | 0 | 0 | asked to slow down 40 times; the rest waits for the next run |
